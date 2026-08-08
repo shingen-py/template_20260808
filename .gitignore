@@ -1,5 +1,10 @@
 .venv/
 __pycache__/
 *.pyc
-.streamlit/
+# 秘密情報（.streamlit/secrets.toml）は除外する。
+# ただし配色設定（.streamlit/config.toml）は共有する。
+# 除外したままだと、閲覧する人の環境によってダークテーマで表示され、
+# 明るい背景を前提に文字色を決めた画面が読めなくなることがある。
+.streamlit/*
+!.streamlit/config.toml
 CLAUDE.local.md
